@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Node / Frontend
+web/node_modules/
+web/dist/
+*.tsbuildinfo
+*.log
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Keep processed data and raw CSVs committed or reproducible?
+# Keep raw CSVs & processed JSONs in repo so GitHub Actions can build directly without flaky external API calls!
+data/raw/*.xls
+data/raw/_*.csv
